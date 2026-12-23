@@ -1,48 +1,409 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Bytex AlgoGuard banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="Bytex AlgoGuard — Deterministic Algorithmic Execution and Real-Time Risk Circuit Breaker">
+  <title>Bytex AlgoGuard</title>
+  <desc>Modern banner illustrating deterministic TWAP and Iceberg order slicing, anti-front-running jitter, VWAP vs raw market impact, and real-time slippage circuit breaker for BYTEX strategies.</desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="55%" stop-color="#101c33"/>
-      <stop offset="100%" stop-color="#0a1a2e"/>
+    <style>
+      .brand-eyebrow { font-family: 'Raleway', 'Plus Jakarta Sans', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; letter-spacing: 5px; }
+      .brand-title   { font-family: 'Raleway', 'Plus Jakarta Sans', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; letter-spacing: -1.5px; }
+      .ui            { font-family: 'Raleway', 'Plus Jakarta Sans', 'Inter', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono          { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+
+    <!-- Canvas Background -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#070C17"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#22c55e"/>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="glowCyan" cx="18%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="76%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#3B82F6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="88%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brand & Element Gradients -->
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.45"/>
     </linearGradient>
-    <linearGradient id="risk" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f87171"/>
-      <stop offset="100%" stop-color="#ef4444"/>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="32%" stop-color="#67E8F9"/>
+      <stop offset="72%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+
+    <linearGradient id="shieldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#090F1D" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="sliceGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="vwapArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="82%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Grid Pattern -->
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#94A3B8" fill-opacity="0.12"/>
     </pattern>
+
+    <!-- Fine Technical Line Grid -->
+    <pattern id="lineGrid" width="112" height="112" patternUnits="userSpaceOnUse">
+      <path d="M 112 0 L 0 0 0 112" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.25"/>
+    </pattern>
+
+    <!-- Outer Clip -->
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1280" height="440" rx="20"/>
+    </clipPath>
+
+    <!-- Chart Clip -->
+    <clipPath id="chartClip">
+      <rect x="664" y="182" width="308" height="136" rx="4"/>
+    </clipPath>
+
+    <!-- Soft Glow Filters -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="dotGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="cardShadow" x="-10%" y="-12%" width="120%" height="132%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
   </defs>
 
-  <rect width="1280" height="360" fill="#0b1220"/>
-  <rect width="1280" height="360" fill="url(#bg)"/>
-  <rect width="1280" height="360" fill="url(#grid)" opacity="0.45"/>
+  <!-- Main Clipped Canvas -->
+  <g clip-path="url(#frameClip)">
+    <!-- Background Layers -->
+    <rect x="0" y="0" width="1280" height="440" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1280" height="440" fill="url(#glowCyan)"/>
+    <rect x="0" y="0" width="1280" height="440" fill="url(#glowIndigo)"/>
+    <rect x="0" y="0" width="1280" height="440" fill="url(#glowAmber)"/>
+    <rect x="0" y="0" width="1280" height="440" fill="url(#lineGrid)"/>
+    <rect x="0" y="0" width="1280" height="440" fill="url(#dotGrid)"/>
 
-  <!-- slice bars -->
-  <g opacity="0.9">
-    <rect x="880" y="92" width="26" height="140" rx="6" fill="#1d4ed8" opacity="0.85"/>
-    <rect x="918" y="112" width="26" height="120" rx="6" fill="#2563eb" opacity="0.85"/>
-    <rect x="956" y="84" width="26" height="148" rx="6" fill="#3b82f6" opacity="0.85"/>
-    <rect x="994" y="124" width="26" height="108" rx="6" fill="#60a5fa" opacity="0.85"/>
-    <rect x="1032" y="100" width="26" height="132" rx="6" fill="#7dd3fc" opacity="0.85"/>
-    <rect x="1070" y="132" width="26" height="100" rx="6" fill="#38bdf8" opacity="0.85"/>
-    <rect x="1108" y="116" width="26" height="116" rx="6" fill="#22c55e" opacity="0.85"/>
-    <rect x="1146" y="140" width="26" height="92" rx="6" fill="#4ade80" opacity="0.85"/>
+    <!-- Faint Decorative Depth Waves -->
+    <path d="M 0,382 Q 160,342 320,368 T 640,340 T 980,358 T 1280,316 L 1280,440 L 0,440 Z" fill="#0EA5E9" fill-opacity="0.035"/>
+    <path d="M 0,398 Q 210,364 420,390 T 840,368 T 1280,350 L 1280,440 L 0,440 Z" fill="#22D3EE" fill-opacity="0.03"/>
+
+    <!-- Top Gradient Accent Hairline -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#accentBar)" opacity="0.9"/>
+
+    <!-- Subtle Corner Crosshairs -->
+    <g stroke="#475569" stroke-width="1" opacity="0.5">
+      <line x1="22" y1="30" x2="36" y2="30"/><line x1="29" y1="23" x2="29" y2="37"/>
+      <line x1="1244" y1="30" x2="1258" y2="30"/><line x1="1251" y1="23" x2="1251" y2="37"/>
+    </g>
+
+    <!-- ============================================================ -->
+    <!-- LEFT COLUMN: BRAND IDENTITY & HEADLINE                       -->
+    <!-- ============================================================ -->
+
+    <!-- Top Eyebrow Pill -->
+    <g transform="translate(58, 56)">
+      <rect x="0" y="0" width="322" height="28" rx="14" fill="#F59E0B" fill-opacity="0.1" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#F59E0B" filter="url(#dotGlow)"/>
+      <text x="29" y="18" class="mono" font-size="10.5" font-weight="600" fill="#FCD34D" letter-spacing="0.9">BYTEX HACKATHON &#183; RISK MIDDLEWARE</text>
+    </g>
+
+    <!-- Custom Hexagonal Shield Emblem -->
+    <g>
+      <polygon points="92.0,126.0 128.4,147.0 128.4,189.0 92.0,210.0 55.6,189.0 55.6,147.0" fill="#22D3EE" fill-opacity="0.08"/>
+      <polygon points="92.0,132.0 123.2,150.0 123.2,186.0 92.0,204.0 60.8,186.0 60.8,150.0" fill="url(#shieldGrad)" stroke="url(#shieldStroke)" stroke-width="2.2" stroke-linejoin="round"/>
+      <polygon points="92.0,140.0 116.2,154.0 116.2,182.0 92.0,196.0 67.8,182.0 67.8,154.0" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 2.5"/>
+      <!-- Sliced Bars Inside Emblem -->
+      <rect x="76" y="170" width="6" height="14" rx="2" fill="#38BDF8" opacity="0.85"/>
+      <rect x="85" y="160" width="6" height="24" rx="2" fill="#22D3EE"/>
+      <rect x="94" y="165" width="6" height="19" rx="2" fill="#34D399"/>
+      <rect x="103" y="153" width="6" height="31" rx="2" fill="#F59E0B" opacity="0.95"/>
+      <!-- Guard Signal Pulse Line -->
+      <path d="M 75,163 L 86,154 L 96,159 L 107,147" fill="none" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="107" cy="147" r="2.6" fill="#F8FAFC" filter="url(#dotGlow)"/>
+    </g>
+
+    <!-- Title Lockup -->
+    <text x="142" y="153" class="brand-eyebrow" font-size="14" fill="#F59E0B">BYTEX</text>
+    <text x="140" y="203" class="brand-title" font-size="56" fill="url(#titleGrad)">AlgoGuard</text>
+
+    <!-- Tagline -->
+    <text x="58" y="248" class="ui" font-size="18.5" font-weight="500" fill="#CBD5E1">Deterministic TWAP &amp; Iceberg execution engine</text>
+    <text x="58" y="275" class="ui" font-size="18.5" font-weight="400" fill="#94A3B8">with a real-time slippage circuit breaker.</text>
+
+    <!-- Feature Glass Pills Row -->
+    <g transform="translate(58, 304)">
+      <rect x="0" y="0" width="156" height="30" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="14" cy="15" r="3.2" fill="#22D3EE"/>
+      <text x="25" y="19.5" class="ui" font-size="11.5" font-weight="600" fill="#E2E8F0">IClock TWAP/Iceberg</text>
+
+      <rect x="166" y="0" width="160" height="30" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="180" cy="15" r="3.2" fill="#34D399"/>
+      <text x="191" y="19.5" class="ui" font-size="11.5" font-weight="600" fill="#E2E8F0">Anti-Front-Run Jitter</text>
+
+      <rect x="336" y="0" width="134" height="30" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#F43F5E" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="350" cy="15" r="3.2" fill="#F43F5E"/>
+      <text x="361" y="19.5" class="ui" font-size="11.5" font-weight="600" fill="#E2E8F0">HaltAll() Switch</text>
+    </g>
+
+    <!-- Verified Tech Stack Strip -->
+    <g transform="translate(58, 352)">
+      <rect x="0" y="0" width="120" height="24" rx="6" fill="#512BD4" fill-opacity="0.2" stroke="#818CF8" stroke-opacity="0.35" stroke-width="0.9"/>
+      <text x="60" y="16" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#C7D2FE">.NET 10 &#183; C# 12</text>
+
+      <rect x="130" y="0" width="90" height="24" rx="6" fill="#1E293B" fill-opacity="0.7" stroke="#475569" stroke-opacity="0.45" stroke-width="0.9"/>
+      <text x="175" y="16" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#CBD5E1">Bytex.Sdk</text>
+
+      <rect x="230" y="0" width="134" height="24" rx="6" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
+      <text x="297" y="16" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#6EE7B7">16/16 Tests Pass</text>
+    </g>
+
+    <!-- Subtle Connector Line into Telemetry Engine -->
+    <path d="M 548,227 C 586,227 600,227 638,227" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.38"/>
+    <circle cx="638" cy="227" r="3" fill="#22D3EE" opacity="0.8"/>
+
+    <!-- ============================================================ -->
+    <!-- RIGHT COLUMN: ILLUSTRATIVE PIPELINE & LIVE TELEMETRY CARD    -->
+    <!-- ============================================================ -->
+
+    <!-- Top Compact Architecture Pipeline Strip -->
+    <g transform="translate(640, 48)">
+      <!-- Step 1: Strategy -->
+      <rect x="0" y="0" width="174" height="42" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+      <rect x="10" y="10" width="4" height="22" rx="2" fill="#F59E0B"/>
+      <text x="22" y="19" class="mono" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">01 &#183; STRATEGY</text>
+      <text x="22" y="33" class="ui" font-size="12" font-weight="700" fill="#F1F5F9">100K USDT Parent</text>
+
+      <!-- Arrow 1 -->
+      <path d="M 181,21 L 196,21 M 192,16.5 L 197,21 L 192,25.5" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Step 2: AlgoGuard -->
+      <rect x="203" y="0" width="176" height="42" rx="10" fill="#0E2235" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="213" y="10" width="4" height="22" rx="2" fill="#22D3EE"/>
+      <text x="225" y="19" class="mono" font-size="9" font-weight="600" fill="#67E8F9" letter-spacing="0.8">02 &#183; ALGOGUARD</text>
+      <text x="225" y="33" class="ui" font-size="12" font-weight="700" fill="#F8FAFC">Slice &#183; Jitter &#183; Gate</text>
+
+      <!-- Arrow 2 -->
+      <path d="M 386,21 L 401,21 M 397,16.5 L 402,21 L 397,25.5" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Step 3: Venues -->
+      <rect x="408" y="0" width="172" height="42" rx="10" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
+      <rect x="418" y="10" width="4" height="22" rx="2" fill="#34D399"/>
+      <text x="430" y="19" class="mono" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">03 &#183; VENUES</text>
+      <text x="430" y="33" class="ui" font-size="12" font-weight="700" fill="#F1F5F9">Binance &#183; Bybit V5</text>
+    </g>
+
+    <!-- Main Glassmorphic Execution Telemetry Card -->
+    <g filter="url(#cardShadow)">
+      <rect x="640" y="106" width="580" height="242" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-opacity="0.75" stroke-width="1.2"/>
+    </g>
+    <line x1="656" y1="107" x2="1204" y2="107" stroke="#E2E8F0" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- Window Header Bar -->
+    <rect x="640" y="106" width="580" height="34" rx="16" fill="#0F172A" fill-opacity="0.7"/>
+    <rect x="640" y="124" width="580" height="16" fill="#0F172A" fill-opacity="0.7"/>
+    <line x1="640" y1="140" x2="1220" y2="140" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Window Chrome Dots -->
+    <circle cx="660" cy="123" r="4.2" fill="#F43F5E" opacity="0.85"/>
+    <circle cx="675" cy="123" r="4.2" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="690" cy="123" r="4.2" fill="#10B981" opacity="0.85"/>
+    <text x="708" y="127" class="mono" font-size="10.5" font-weight="500" fill="#94A3B8">algoguard-live-engine &#183; IClock scheduler</text>
+
+    <!-- Status Pill -->
+    <rect x="1128" y="114" width="76" height="18" rx="9" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.45" stroke-width="0.9"/>
+    <circle cx="1140" cy="123" r="3" fill="#34D399" filter="url(#dotGlow)"/>
+    <text x="1149" y="126.5" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">ARMED</text>
+
+    <!-- ================= INNER LEFT PANEL: EXECUTION CHART ================= -->
+    <rect x="656" y="154" width="326" height="180" rx="10" fill="url(#panelGrad)" stroke="#1E293B" stroke-width="1"/>
+    <text x="670" y="172" class="mono" font-size="9.5" font-weight="700" fill="#CBD5E1" letter-spacing="0.8">SLICE EXECUTION vs MARKET IMPACT</text>
+
+    <!-- Legend -->
+    <circle cx="904" cy="168.5" r="3" fill="#F43F5E"/>
+    <text x="911" y="172" class="mono" font-size="8.5" fill="#94A3B8">Raw</text>
+    <circle cx="939" cy="168.5" r="3" fill="#22D3EE"/>
+    <text x="946" y="172" class="mono" font-size="8.5" fill="#94A3B8">VWAP</text>
+
+    <!-- Chart Internal Gridlines -->
+    <g stroke="#1E293B" stroke-width="0.8" stroke-dasharray="2 3">
+      <line x1="668" y1="196" x2="970" y2="196"/>
+      <line x1="668" y1="222" x2="970" y2="222"/>
+      <line x1="668" y1="274" x2="970" y2="274"/>
+      <line x1="668" y1="298" x2="970" y2="298"/>
+    </g>
+
+    <!-- Clipped Chart Content -->
+    <g clip-path="url(#chartClip)">
+      <!-- Subtle Candlesticks -->
+      <line x1="684" y1="236" x2="684" y2="260" stroke="#10B981" stroke-width="1.2" opacity="0.22"/><rect x="680.5" y="242" width="7" height="12" rx="1.5" fill="#10B981" opacity="0.24"/>
+      <line x1="712" y1="228" x2="712" y2="254" stroke="#10B981" stroke-width="1.2" opacity="0.22"/><rect x="708.5" y="234" width="7" height="12" rx="1.5" fill="#10B981" opacity="0.24"/>
+      <line x1="740" y1="232" x2="740" y2="258" stroke="#F43F5E" stroke-width="1.2" opacity="0.22"/><rect x="736.5" y="238" width="7" height="6" rx="1.5" fill="#F43F5E" opacity="0.24"/>
+      <line x1="768" y1="222" x2="768" y2="250" stroke="#10B981" stroke-width="1.2" opacity="0.22"/><rect x="764.5" y="230" width="7" height="12" rx="1.5" fill="#10B981" opacity="0.24"/>
+      <line x1="796" y1="226" x2="796" y2="252" stroke="#F43F5E" stroke-width="1.2" opacity="0.22"/><rect x="792.5" y="236" width="7" height="8" rx="1.5" fill="#F43F5E" opacity="0.24"/>
+      <line x1="824" y1="218" x2="824" y2="246" stroke="#10B981" stroke-width="1.2" opacity="0.22"/><rect x="820.5" y="224" width="7" height="14" rx="1.5" fill="#10B981" opacity="0.24"/>
+      <line x1="852" y1="220" x2="852" y2="244" stroke="#F43F5E" stroke-width="1.2" opacity="0.22"/><rect x="848.5" y="228" width="7" height="8" rx="1.5" fill="#F43F5E" opacity="0.24"/>
+      <line x1="880" y1="214" x2="880" y2="242" stroke="#10B981" stroke-width="1.2" opacity="0.22"/><rect x="876.5" y="220" width="7" height="14" rx="1.5" fill="#10B981" opacity="0.24"/>
+      <line x1="908" y1="210" x2="908" y2="238" stroke="#10B981" stroke-width="1.2" opacity="0.22"/><rect x="904.5" y="218" width="7" height="12" rx="1.5" fill="#10B981" opacity="0.24"/>
+      <line x1="936" y1="208" x2="936" y2="236" stroke="#F43F5E" stroke-width="1.2" opacity="0.22"/><rect x="932.5" y="216" width="7" height="10" rx="1.5" fill="#F43F5E" opacity="0.24"/>
+
+      <!-- Shaded Slippage Saved Area -->
+      <path d="M 674,248 C 680.3,245.8 699.0,239.7 712,235 C 725.0,230.3 738.3,224.3 752,220 C 765.7,215.7 779.7,212.0 794,209 C 808.3,206.0 823.0,204.0 838,202 C 853.0,200.0 869.0,198.3 884,197 C 899.0,195.7 915.0,194.8 928,194 C 941.0,193.2 956.3,192.3 962,192 L 962,235 C 957.3,235.2 943.0,235.7 934,236 C 925.0,236.3 916.7,236.7 908,237 C 899.3,237.3 890.7,237.7 882,238 C 873.3,238.3 864.7,238.3 856,239 C 847.3,239.7 838.7,241.7 830,242 C 821.3,242.3 812.5,240.7 804,241 C 795.5,241.3 787.2,243.7 779,244 C 770.8,244.3 763.5,242.5 755,243 C 746.5,243.5 736.8,246.5 728,247 C 719.2,247.5 711.0,245.8 702,246 C 693.0,246.2 678.7,247.7 674,248 Z" fill="#F43F5E" fill-opacity="0.09"/>
+
+      <!-- VWAP Under-area -->
+      <path d="M 674,248 C 678.7,247.7 693.0,246.2 702,246 C 711.0,245.8 719.2,247.5 728,247 C 736.8,246.5 746.5,243.5 755,243 C 763.5,242.5 770.8,244.3 779,244 C 787.2,243.7 795.5,241.3 804,241 C 812.5,240.7 821.3,242.3 830,242 C 838.7,241.7 847.3,239.7 856,239 C 864.7,238.3 873.3,238.3 882,238 C 890.7,237.7 899.3,237.3 908,237 C 916.7,236.7 925.0,236.3 934,236 C 943.0,235.7 957.3,235.2 962,235 L 962,318 L 674,318 Z" fill="url(#vwapArea)"/>
+
+      <!-- Jittered TWAP / Iceberg Slice Bars -->
+      <g>
+        <rect x="676" y="286" width="13" height="32" rx="2.5" fill="url(#sliceGrad)" opacity="0.88"/>
+        <rect x="698" y="297" width="11" height="21" rx="2.5" fill="url(#sliceGrad)" opacity="0.72"/>
+        <rect x="719" y="278" width="15" height="40" rx="2.5" fill="url(#sliceGrad)" opacity="0.95"/>
+        <rect x="746" y="300" width="10" height="18" rx="2.5" fill="url(#sliceGrad)" opacity="0.65"/>
+        <rect x="767" y="282" width="14" height="36" rx="2.5" fill="url(#sliceGrad)" opacity="0.88"/>
+        <rect x="791" y="292" width="12" height="26" rx="2.5" fill="url(#sliceGrad)" opacity="0.78"/>
+        <rect x="816" y="274" width="16" height="44" rx="2.5" fill="url(#sliceGrad)" opacity="0.96"/>
+        <rect x="844" y="298" width="10" height="20" rx="2.5" fill="url(#sliceGrad)" opacity="0.68"/>
+        <rect x="867" y="284" width="14" height="34" rx="2.5" fill="url(#sliceGrad)" opacity="0.85"/>
+        <rect x="892" y="290" width="13" height="28" rx="2.5" fill="url(#sliceGrad)" opacity="0.82"/>
+        <rect x="919" y="280" width="15" height="38" rx="2.5" fill="url(#sliceGrad)" opacity="0.92"/>
+        <rect x="945" y="294" width="12" height="24" rx="2.5" fill="url(#sliceGrad)" opacity="0.75"/>
+      </g>
+
+      <!-- Arrival Price Reference Line -->
+      <line x1="668" y1="248" x2="970" y2="248" stroke="#F59E0B" stroke-width="1" stroke-dasharray="4 3" opacity="0.75"/>
+
+      <!-- Raw Market Impact Curve (Dashed Rose) -->
+      <path d="M 674,248 C 680.3,245.8 699.0,239.7 712,235 C 725.0,230.3 738.3,224.3 752,220 C 765.7,215.7 779.7,212.0 794,209 C 808.3,206.0 823.0,204.0 838,202 C 853.0,200.0 869.0,198.3 884,197 C 899.0,195.7 915.0,194.8 928,194 C 941.0,193.2 956.3,192.3 962,192" fill="none" stroke="#F43F5E" stroke-width="1.8" stroke-dasharray="5 3.5" opacity="0.88"/>
+
+      <!-- AlgoGuard VWAP Curve (Glowing Cyan) -->
+      <path d="M 674,248 C 678.7,247.7 693.0,246.2 702,246 C 711.0,245.8 719.2,247.5 728,247 C 736.8,246.5 746.5,243.5 755,243 C 763.5,242.5 770.8,244.3 779,244 C 787.2,243.7 795.5,241.3 804,241 C 812.5,240.7 821.3,242.3 830,242 C 838.7,241.7 847.3,239.7 856,239 C 864.7,238.3 873.3,238.3 882,238 C 890.7,237.7 899.3,237.3 908,237 C 916.7,236.7 925.0,236.3 934,236 C 943.0,235.7 957.3,235.2 962,235" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" filter="url(#softGlow)"/>
+
+      <!-- Endpoint Nodes -->
+      <circle cx="962" cy="192" r="3" fill="#F43F5E"/>
+      <circle cx="962" cy="235" r="3.6" fill="#22D3EE" filter="url(#dotGlow)"/>
+      <circle cx="962" cy="235" r="1.5" fill="#F8FAFC"/>
+    </g>
+
+    <!-- Chart Annotations -->
+    <text x="670" y="261" class="mono" font-size="8.2" font-weight="600" fill="#FCD34D" opacity="0.9">ARRIVAL BENCHMARK</text>
+    <text x="845" y="189" class="mono" font-size="8" font-weight="600" fill="#FDA4AF">Impact Saved</text>
+    <text x="670" y="328" class="mono" font-size="8" fill="#64748B">t0 &#183; JITTERED SLICES (QTY &#177;18%)</text>
+    <text x="964" y="328" text-anchor="end" class="mono" font-size="8" fill="#64748B">tN</text>
+
+    <!-- ================= INNER RIGHT PANEL: CIRCUIT BREAKER ================= -->
+    <rect x="996" y="154" width="208" height="180" rx="10" fill="url(#panelGrad)" stroke="#1E293B" stroke-width="1"/>
+    <text x="1100" y="172" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#CBD5E1" letter-spacing="0.8">SLIPPAGE BREAKER</text>
+
+    <!-- Semi-circular Gauge Arcs (center 1100, 238, r=48) -->
+    <path d="M 1052.0,238.0 A 48 48 0 0 1 1148.0,238.0" fill="none" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 1052.0,238.0 A 48 48 0 0 1 1085.17,192.35" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 1133.94,204.06 A 48 48 0 0 1 1148.0,238.0" fill="none" stroke="#F43F5E" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 1085.17,192.35 A 48 48 0 0 1 1133.94,204.06" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="butt"/>
+
+    <!-- Gauge Ticks -->
+    <g>
+      <line x1="1060.5" y1="238.0" x2="1056.0" y2="238.0" stroke="#64748B" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="1062.43" y1="225.79" x2="1058.15" y2="224.4" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1068.04" y1="214.78" x2="1064.4" y2="212.14" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1076.78" y1="206.04" x2="1074.14" y2="202.4" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1087.79" y1="200.43" x2="1086.4" y2="196.15" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1100.0" y1="198.5" x2="1100.0" y2="194.0" stroke="#64748B" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="1112.21" y1="200.43" x2="1113.6" y2="196.15" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1123.22" y1="206.04" x2="1125.86" y2="202.4" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1131.96" y1="214.78" x2="1135.6" y2="212.14" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1137.57" y1="225.79" x2="1141.85" y2="224.4" stroke="#64748B" stroke-width="0.9" stroke-linecap="round"/>
+      <line x1="1139.5" y1="238.0" x2="1144.0" y2="238.0" stroke="#64748B" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Gauge Needle (pointing to 4.2 / 15 bps) -->
+    <polygon points="1075.14,207.95 1096.53,240.87 1103.47,235.13" fill="#F8FAFC"/>
+    <circle cx="1100" cy="238" r="5" fill="#0F172A" stroke="#F8FAFC" stroke-width="2"/>
+
+    <!-- Readout Below Pivot -->
+    <text x="1100" y="257" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#34D399">+4.2 bps</text>
+    <text x="1100" y="269" text-anchor="middle" class="mono" font-size="8.2" fill="#64748B" letter-spacing="0.6">LIMIT 15.0 BPS</text>
+
+    <!-- Subtle Divider -->
+    <line x1="1012" y1="278" x2="1188" y2="278" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Status Rows -->
+    <g class="mono" font-size="9.2">
+      <text x="1012" y="294" fill="#94A3B8">Pre-Trade Gate</text>
+      <text x="1188" y="294" text-anchor="end" font-weight="700" fill="#34D399">PASS</text>
+
+      <text x="1012" y="310" fill="#94A3B8">Signed Auth</text>
+      <text x="1188" y="310" text-anchor="end" font-weight="600" fill="#67E8F9">HMAC-256</text>
+
+      <text x="1012" y="326" fill="#94A3B8">Kill-Switch</text>
+      <text x="1188" y="326" text-anchor="end" font-weight="700" fill="#FCD34D">HaltAll()</text>
+    </g>
+
+    <!-- Bottom Telemetry Strip Right -->
+    <g transform="translate(640, 360)">
+      <rect x="0" y="0" width="580" height="30" rx="8" fill="#0B1120" fill-opacity="0.82" stroke="#1E293B" stroke-width="1"/>
+      <text x="16" y="19" class="mono" font-size="9.5" fill="#94A3B8">
+        <tspan fill="#22D3EE">&#9679;</tspan> IStrategyContext &#183; IClock &#183; IVenueAdapter
+      </text>
+      <text x="564" y="19" text-anchor="end" class="mono" font-size="9.5" fill="#94A3B8">
+        CLI: <tspan fill="#E2E8F0">twap &#183; iceberg &#183; halt &#183; resume</tspan>
+      </text>
+    </g>
+
+    <!-- Outer Border Frame -->
+    <rect x="1" y="1" width="1278" height="438" rx="19" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
   </g>
-
-  <!-- risk circuit breaker line -->
-  <path d="M 868 212 H 1180" stroke="url(#risk)" stroke-width="3" stroke-dasharray="10 8" opacity="0.9"/>
-  <circle cx="1180" cy="212" r="7" fill="#ef4444"/>
-  <text x="1172" y="70" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#fca5a5">slippage circuit breaker</text>
-
-  <!-- title -->
-  <text x="80" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="2.5" fill="#7dd3fc" font-weight="700">BYTEX HACKATHON</text>
-  <text x="78" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" fill="#f8fafc" font-weight="800">Bytex AlgoGuard</text>
-  <rect x="80" y="206" width="360" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="80" y="258" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#cbd5e1">Deterministic TWAP + Iceberg execution</text>
-  <text x="80" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#cbd5e1">with a real-time slippage circuit breaker.</text>
 </svg>

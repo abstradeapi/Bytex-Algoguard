@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="6 Bugs Found Only Through Live Binance Spot Testnet Testing — All Fixed">
+  <title>Bytex AlgoGuard — Live Testing Bugs Caught &amp; Fixed</title>
+  <desc>Grid of six real integration bugs uncovered only during live Binance Spot Testnet testing and their applied fixes, plus adapter verification status.</desc>
+
+  <defs>
+    <style>
+      .ui   { font-family: 'Raleway', 'Plus Jakarta Sans', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#070C17"/>
+    </linearGradient>
+
+    <radialGradient id="glowAmber" cx="12%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="88%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="border2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="tileG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.93"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.97"/>
+    </linearGradient>
+
+    <pattern id="dots2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#94A3B8" fill-opacity="0.1"/>
+    </pattern>
+
+    <clipPath id="clip2">
+      <rect x="0" y="0" width="1200" height="326" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip2)">
+    <rect width="1200" height="326" fill="url(#bg2)"/>
+    <rect width="1200" height="326" fill="url(#glowAmber)"/>
+    <rect width="1200" height="326" fill="url(#glowEmerald)"/>
+    <rect width="1200" height="326" fill="url(#dots2)"/>
+
+    <!-- Header -->
+    <g transform="translate(28, 22)">
+      <text x="0" y="17" class="ui" font-size="16.5" font-weight="800" fill="#F8FAFC">6 Bugs Found <tspan fill="#FCD34D">Only</tspan> Through Live Testing</text>
+      <text x="368" y="17" class="mono" font-size="10.5" fill="#64748B">&#183; unit mocks didn't catch these</text>
+      <rect x="1028" y="0" width="116" height="24" rx="12" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="1086" y="15.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">6 / 6 FIXED</text>
+    </g>
+
+    <!-- Row 1 -->
+    <g transform="translate(28, 60)">
+      <rect width="370" height="98" rx="12" fill="url(#tileG)" stroke="#334155" stroke-width="1.2">
+        <animate attributeName="stroke" values="#22D3EE;#334155;#334155;#334155" keyTimes="0;0.1;0.167;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="14" width="3.5" height="70" rx="1.7" fill="#F43F5E"/>
+      <text x="16" y="25" class="mono" font-size="9.5" font-weight="700" fill="#FDA4AF">BUG A &#183; WRONG ADAPTER</text>
+      <rect x="304" y="11" width="52" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="330" y="23.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#6EE7B7">FIXED</text>
+      <text x="16" y="47" class="ui" font-size="12" font-weight="600" fill="#CBD5E1">Key was Spot (/api/v3), not Futures (/fapi/v1).</text>
+      <rect x="16" y="61" width="338" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="26" y="76.5" class="mono" font-size="9.5" fill="#67E8F9">&#8594; Added BinanceSpotTestnetAdapter</text>
+    </g>
+
+    <g transform="translate(415, 60)">
+      <rect width="370" height="98" rx="12" fill="url(#tileG)" stroke="#334155" stroke-width="1.2">
+        <animate attributeName="stroke" values="#334155;#334155;#22D3EE;#334155;#334155" keyTimes="0;0.167;0.267;0.333;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="14" width="3.5" height="70" rx="1.7" fill="#F59E0B"/>
+      <text x="16" y="25" class="mono" font-size="9.5" font-weight="700" fill="#FCD34D">BUG B &#183; CLIENT ORDER ID &gt; 36 CHARS</text>
+      <rect x="304" y="11" width="52" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="330" y="23.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#6EE7B7">FIXED</text>
+      <text x="16" y="47" class="ui" font-size="12" font-weight="600" fill="#CBD5E1">39-char GUID triggered HTTP 400 (-1100).</text>
+      <rect x="16" y="61" width="338" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="26" y="76.5" class="mono" font-size="9.5" fill="#67E8F9">&#8594; 8-char AlgoId (e.g. fe28278b_twap_0)</text>
+    </g>
+
+    <g transform="translate(802, 60)">
+      <rect width="370" height="98" rx="12" fill="url(#tileG)" stroke="#334155" stroke-width="1.2">
+        <animate attributeName="stroke" values="#334155;#334155;#22D3EE;#334155;#334155" keyTimes="0;0.333;0.433;0.5;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="14" width="3.5" height="70" rx="1.7" fill="#22D3EE"/>
+      <text x="16" y="25" class="mono" font-size="9.5" font-weight="700" fill="#67E8F9">BUG C &#183; FILL REPORTING RACE</text>
+      <rect x="304" y="11" width="52" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="330" y="23.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#6EE7B7">FIXED</text>
+      <text x="16" y="47" class="ui" font-size="12" font-weight="600" fill="#CBD5E1">Immediate poll returned NEW before match.</text>
+      <rect x="16" y="61" width="338" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="26" y="76.5" class="mono" font-size="9.5" fill="#67E8F9">&#8594; Added short poll-retry loop</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(28, 172)">
+      <rect width="370" height="98" rx="12" fill="url(#tileG)" stroke="#334155" stroke-width="1.2">
+        <animate attributeName="stroke" values="#334155;#334155;#22D3EE;#334155;#334155" keyTimes="0;0.5;0.6;0.667;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="14" width="3.5" height="70" rx="1.7" fill="#818CF8"/>
+      <text x="16" y="25" class="mono" font-size="9.5" font-weight="700" fill="#C7D2FE">BUG D &#183; MIN NOTIONAL = 5 USDT</text>
+      <rect x="304" y="11" width="52" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="330" y="23.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#6EE7B7">FIXED</text>
+      <text x="16" y="47" class="ui" font-size="12" font-weight="600" fill="#CBD5E1">Small cancel-test orders rejected on Spot.</text>
+      <rect x="16" y="61" width="338" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="26" y="76.5" class="mono" font-size="9.5" fill="#67E8F9">&#8594; Sized test orders above 5 USDT</text>
+    </g>
+
+    <g transform="translate(415, 172)">
+      <rect width="370" height="98" rx="12" fill="url(#tileG)" stroke="#334155" stroke-width="1.2">
+        <animate attributeName="stroke" values="#334155;#334155;#22D3EE;#334155;#334155" keyTimes="0;0.667;0.767;0.833;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="14" width="3.5" height="70" rx="1.7" fill="#34D399"/>
+      <text x="16" y="25" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">BUG E &#183; PASSIVE ORDERS UNFILLED</text>
+      <rect x="304" y="11" width="52" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="330" y="23.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#6EE7B7">FIXED</text>
+      <text x="16" y="47" class="ui" font-size="12" font-weight="600" fill="#CBD5E1">Orders resting at bid missed short window.</text>
+      <rect x="16" y="61" width="338" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="26" y="76.5" class="mono" font-size="9.5" fill="#67E8F9">&#8594; Added AggressivePricing (cross spread)</text>
+    </g>
+
+    <g transform="translate(802, 172)">
+      <rect width="370" height="98" rx="12" fill="url(#tileG)" stroke="#334155" stroke-width="1.2">
+        <animate attributeName="stroke" values="#334155;#334155;#22D3EE;#334155;#334155" keyTimes="0;0.833;0.933;1.0;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="14" width="3.5" height="70" rx="1.7" fill="#F43F5E"/>
+      <text x="16" y="25" class="mono" font-size="9.5" font-weight="700" fill="#FDA4AF">BUG F &#183; SLICE COUNT OFF-BY-ONE</text>
+      <rect x="304" y="11" width="52" height="18" rx="9" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="330" y="23.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#6EE7B7">FIXED</text>
+      <text x="16" y="47" class="ui" font-size="12" font-weight="600" fill="#CBD5E1">Floor division on Duration / Interval lost 1.</text>
+      <rect x="16" y="61" width="338" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="26" y="76.5" class="mono" font-size="9.5" fill="#67E8F9">&#8594; Duration = interval * slices</text>
+    </g>
+
+    <!-- Bottom Honest Adapter Coverage Strip -->
+    <g transform="translate(28, 282)" class="mono" font-size="9.8">
+      <rect width="1144" height="28" rx="8" fill="#0B1120" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+
+      <circle cx="18" cy="14" r="4" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="17.5" fill="#E2E8F0">Binance Spot (/api/v3) <tspan fill="#6EE7B7" font-weight="700">LIVE FILLED</tspan></text>
+
+      <circle cx="385" cy="14" r="4" fill="#F59E0B"/>
+      <text x="396" y="17.5" fill="#E2E8F0">Futures (/fapi/v1) &amp; Bybit V5 <tspan fill="#FCD34D" font-weight="700">SIGNING VERIFIED ONLY</tspan></text>
+
+      <circle cx="870" cy="14" r="4" fill="none" stroke="#64748B" stroke-width="1.5"/>
+      <text x="881" y="17.5" fill="#94A3B8">WS User-Data Fills <tspan fill="#CBD5E1">PENDING (REST POLLING)</tspan></text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="324" rx="17" fill="none" stroke="url(#border2)" stroke-width="1.4"/>
+  </g>
+</svg>

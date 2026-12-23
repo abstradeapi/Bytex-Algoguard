@@ -205,6 +205,18 @@ Measured on the live Binance Spot testnet (BTCUSDT) and the deterministic backte
 
 ---
 
+## Live Testing (Binance Spot Testnet)
+
+<p align="center">
+  <img src="./docs/live-testing-terminal.svg" alt="Binance Spot Testnet Live Testing Log & 5-Slice TWAP Replay" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./docs/live-bugs-fixed.svg" alt="6 Bugs Found Only Through Live Testing — All Fixed" width="100%" />
+</p>
+
+---
+
 ## API & Usage
 
 ```csharp
