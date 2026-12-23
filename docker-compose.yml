@@ -1,0 +1,12 @@
+services:
+  algoguard:
+    build: .
+    environment:
+      BYTEX_TESTNET_API_KEY: ${BYTEX_TESTNET_API_KEY:-}
+      BYTEX_TESTNET_API_SECRET: ${BYTEX_TESTNET_API_SECRET:-}
+    command: ["backtest"]
+
+  tests:
+    build: .
+    entrypoint: ["dotnet", "test", "-c", "Release", "--no-build", "/src/tests/Bytex.AlgoGuard.Tests/Bytex.AlgoGuard.Tests.csproj"]
+    command: []
